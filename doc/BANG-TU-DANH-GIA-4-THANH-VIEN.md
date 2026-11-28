@@ -71,7 +71,7 @@ Tài liệu tổng hợp tự đánh giá cá nhân và tiến độ 5 Sprint ch
 | **Sprint 5** | Rà soát toàn bộ minh chứng kiểm thử, cập nhật báo cáo tự đánh giá 5 Sprint (`doc/TU-DANH-GIA-5-SPRINT.md`, `doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md`, `doc/TU-DANH-GIA-PHAM-MINH-PHUC.md`) và tạo Pull Request (`docs/phuc-test-responsive`) vào `main`. | Hoàn tất đầy đủ tài liệu phần việc được giao đúng quy trình Git Flow trước hạn nộp bài. |
 ## 4. Khung Self-Report 5 Sprint dành cho các thành viên còn lại
 
-Các thành viên **Nguyễn Hải Đăng** và **Phạm Minh Phúc** có thể điền trực tiếp vào khung dưới đây cho từng Sprint (từ Sprint 1 đến Sprint 5):
+Các thành viên **Nguyễn Hải Đăng** có thể điền trực tiếp vào khung dưới đây cho từng Sprint (từ Sprint 1 đến Sprint 5):
 
 1. **Sprint 1:** Công việc phụ trách — Kết quả đạt được — Khó khăn/lưu ý.
 2. **Sprint 2:** Công việc phụ trách — Kết quả đạt được — Khó khăn/lưu ý.
