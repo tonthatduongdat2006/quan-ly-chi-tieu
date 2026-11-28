@@ -267,4 +267,5 @@ erDiagram
 - [doc/TU-DANH-GIA-5-SPRINT.md](doc/TU-DANH-GIA-5-SPRINT.md) — Báo cáo tự đánh giá qua 5 sprint (S1–S5).
 - [doc/TU-DANH-GIA-TON-THAT-DUONG-DAT.md](doc/TU-DANH-GIA-TON-THAT-DUONG-DAT.md) — Bản tự đánh giá bản thân của Tôn Thất Dương Đạt.
 - [doc/TU-DANH-GIA-VAN-LE-TIEN-HUNG.md](doc/TU-DANH-GIA-VAN-LE-TIEN-HUNG.md) — Bản tự đánh giá bản thân của Văn Lê Tiến Hùng.
+- [doc/TU-DANH-GIA-PHAM-MINH-PHUC.md](doc/TU-DANH-GIA-PHAM-MINH-PHUC.md) — Bản tự đánh giá bản thân của Phạm Minh Phúc.
 - [doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md](doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md) — Bảng tự đánh giá bản thân cho 4 thành viên.
