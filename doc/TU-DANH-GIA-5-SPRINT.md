@@ -12,7 +12,6 @@ Tài liệu tổng hợp tiến độ và tự đánh giá theo 5 Sprint (S1–S
 | **Phạm Minh Phúc** | **20%** | Đối chiếu thêm minh chứng/báo cáo thực tế theo từng Sprint |
 | **Tổng cộng** | **100%** | — |
 
----
 
 ## 1. Báo cáo 5 Sprint (S1–S5) — Tôn Thất Dương Đạt
 
@@ -24,7 +23,6 @@ Tài liệu tổng hợp tiến độ và tự đánh giá theo 5 Sprint (S1–S
 | **S4** | Tối ưu hóa hiệu năng, theo dõi & ghi log (Task 4) | Triển khai hệ thống lên Vercel, cấu hình biến môi trường, đọc log và xử lý lỗi runtime/kết nối API. | Ứng dụng chạy ổn định trên môi trường thật; kiểm soát tốt lỗi kết nối và biến môi trường. |
 | **S5** | UI/UX Peer Review, tài liệu & hoàn tất nộp bài (Task 5 & Submission) | Cập nhật hoàn chỉnh `README.md`, hệ thống hóa thư mục tài liệu `doc/` và chốt danh sách đầu mục nộp bài trên GitHub. | Hoàn thiện hồ sơ tài liệu và các đầu mục nộp bài theo đúng yêu cầu. |
 
----
 
 ## 2. Báo cáo 5 Sprint (S1–S5) — Văn Lê Tiến Hùng
 
@@ -36,7 +34,6 @@ Tài liệu tổng hợp tiến độ và tự đánh giá theo 5 Sprint (S1–S
 | **S4** | Tối ưu hóa hiệu năng, theo dõi & ghi log (Task 4) | Thiết lập và kiểm tra theo dõi hành vi người dùng (Google Analytics 4), đánh giá tốc độ tải trang và trải nghiệm sử dụng thực tế. | Ghi nhận được dữ liệu truy cập thực tế và phản hồi trải nghiệm sau khi triển khai. |
 | **S5** | UI/UX Peer Review, tài liệu & hoàn tất nộp bài (Task 5 & Submission) | Thực hiện đánh giá UI/UX Peer Review, tổng hợp phản hồi từ các nhóm khác và kiểm tra video demo trước khi nộp. | Hoàn thiện phần phản hồi peer review và kiểm tra luồng minh họa trước khi nộp bài. |
 
----
 
 ## 3. Báo cáo 5 Sprint (S1–S5) - Nguyễn Hải Đăng
 
@@ -48,7 +45,6 @@ Các thành viên **Nguyễn Hải Đăng** điền trực tiếp từng Sprint 
 4. **S4:** ...
 5. **S5:** ...
 
----
 
 ## 4. Báo cáo 5 Sprint (S1–S5) — Phạm Minh Phúc
 
@@ -60,7 +56,6 @@ Các thành viên **Nguyễn Hải Đăng** điền trực tiếp từng Sprint 
 | *S4* | Bảng kiểm thử thủ công & bằng chứng responsive đa thiết bị (Task 2 & 4) | Lập bảng kiểm thử thủ công chi tiết (`doc/TEST_REPORT.md`) cho 4 nhóm tính năng tương tác và chụp ảnh kiểm thử giao diện trên 3 kích thước Mobile (`375px`), Tablet (`768px`), Desktop (`1280px`) tại `doc/responsive/`. | Hoàn thành 100% test cases đạt yêu cầu và đầy đủ minh chứng responsive; đã kiểm tra kỹ lỗi tràn khung trên mobile. |
 | *S5* | Rà soát minh chứng, tự đánh giá 5 Sprint & quy trình PR (Task 1 & 5) | Rà soát toàn bộ minh chứng kiểm thử, cập nhật báo cáo tự đánh giá 5 Sprint (`doc/TU-DANH-GIA-5-SPRINT.md`, `doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md`, `doc/TU-DANH-GIA-PHAM-MINH-PHUC.md`) và tạo Pull Request (`docs/phuc-test-responsive`) vào nhánh `main`. | Hoàn tất đầy đủ tài liệu phần việc được giao trước hạn nộp; đã đối chiếu đúng cấu trúc thư mục và quy trình Git Flow của nhóm. |
 
----
 
 ## 5. Tự đánh giá & ghi nhận các thành viên
 
