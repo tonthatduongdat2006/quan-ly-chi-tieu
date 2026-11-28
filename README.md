@@ -255,7 +255,7 @@ erDiagram
 | :--- | :--- | :--- | :--- | :--- |
 | **Tôn Thất Dương Đạt** | `24090061` | Code (cùng AI `claude`): giao diện nhiều trang, Tailwind CSS, backend API AI, cấu hình triển khai, quản lý GitHub, README | [Đánh giá chung nhóm](doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md) | [Tự đánh giá - Tôn Thất Dương Đạt](doc/TU-DANH-GIA-TON-THAT-DUONG-DAT.md) |
 | **Văn Lê Tiến Hùng** | `24090008` | Wireframe, Lighthouse, UI/UX Peer Review hai nhóm; định hướng giao diện/luồng thao tác | [Đánh giá chung nhóm](doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md) | [Tự đánh giá - Văn Lê Tiến Hùng](doc/TU-DANH-GIA-VAN-LE-TIEN-HUNG.md) |
-| **Phạm Minh Phúc** | `24090011` | Bảng kiểm thử thủ công, ảnh responsive Mobile/Tablet/Desktop, self-report | [Đánh giá chung nhóm](doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md) | [Tự đánh giá - Văn Lê Tiến Hùng](doc/TU-DANH-GIA-PHAM-MINH-PHUC.md) |
+| **Phạm Minh Phúc** | `24090011` | Bảng kiểm thử thủ công, ảnh responsive Mobile/Tablet/Desktop, self-report | [Đánh giá chung nhóm](doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md) | [Tự đánh giá - Phạm Minh Phúc](doc/TU-DANH-GIA-PHAM-MINH-PHUC.md) |
 | **Nguyễn Hải Đăng** | `24090018` | *(Chưa cập nhật)* | [Đánh giá chung nhóm](doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md) | *(Chưa cập nhật)* |
 
 ### Tài liệu bổ sung trong thư mục `doc/`
