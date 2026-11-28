@@ -54,9 +54,12 @@ Các thành viên **Nguyễn Hải Đăng** và **Phạm Minh Phúc** điền tr
 4. **S4:** ...
 5. **S5:** ...
 
-### Báo cáo 5 Sprint (S1–S5) — Phạm Minh Phúc
-1. **S1: Nghiên cứu yêu cầu bài toán quản lý chi tiêu cá nhân, tham gia thống nhất luồng chức năng chính (Đăng nhập, Thiết lập số dư, Thêm khoản chi, Quét hóa đơn AI) – Hoàn thiện kịch bản luồng người dùng đầu vào – Chưa có lưu ý phát sinh.
-2. **S2: Phối hợp kiểm tra giao diện nhập liệu (Form thêm khoản chi, Modal điều khoản / thiết lập số dư) và ràng buộc dữ liệu đầu vào (validation số tiền, trường bắt buộc) – Đảm bảo form chặn dữ liệu rỗng/sai định dạng – Cần đồng bộ thông báo lỗi rõ ràng trên giao diện.
-3. **S3: Trải nghiệm và kiểm tra luồng Quét hóa đơn AI tạo bản nháp (`05-quet-hoa-don-ai`) cùng bộ lọc lịch sử giao dịch – Xác nhận luồng trích xuất bản nháp và lọc dữ liệu hoạt động ổn định – Cần tối ưu hiển thị bảng/thẻ trên màn hình nhỏ.
-4. **S4: Lập bảng kiểm thử thủ công chi tiết (`doc/TEST_REPORT.md`) cho 4 nhóm tính năng tương tác và thực hiện chụp ảnh kiểm thử giao diện trên đủ 3 kích thước Mobile (`375px`), Tablet (`768px`), Desktop (`1280px`) tại `doc/responsive/` – Hoàn thành 100% test cases đạt yêu cầu và đầy đủ minh chứng responsive – Đã kiểm tra kỹ lỗi tràn khung trên mobile.
-5. **S5: Rà soát toàn bộ minh chứng kiểm thử, cập nhật báo cáo tự đánh giá 5 Sprint (`doc/TU-DANH-GIA-5-SPRINT.md`, `doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md`, `doc/TU-DANH-GIA-PHAM-MINH-PHUC.md`) và tạo Pull Request (`docs/phuc-test-responsive`) vào nhánh `main` – Hoàn tất đầy đủ tài liệu phần việc được giao trước hạn nộp – Đã đối chiếu đúng cấu trúc thư mục và quy trình Git Flow của nhóm.
+## 4. Báo cáo 5 Sprint (S1–S5) — Phạm Minh Phúc
+
+| *Sprint* | *Mục tiêu & liên kết tiêu chí* | *Công việc đã thực hiện* | *Kết quả & ghi chú* |
+| ----- | ----- | ----- | ----- |
+| *S1* | Nghiên cứu yêu cầu bài toán & thống nhất luồng chức năng chính | Nghiên cứu yêu cầu bài toán quản lý chi tiêu cá nhân, tham gia thống nhất luồng chức năng chính (Đăng nhập, Thiết lập số dư, Thêm khoản chi, Quét hóa đơn AI). | Hoàn thiện kịch bản luồng người dùng đầu vào; chưa có lưu ý phát sinh. |
+| *S2* | Kiểm tra giao diện nhập liệu & ràng buộc dữ liệu đầu vào (Task 2) | Phối hợp kiểm tra giao diện nhập liệu (Form thêm khoản chi, Modal điều khoản / thiết lập số dư) và ràng buộc dữ liệu đầu vào (validation số tiền, trường bắt buộc). | Đảm bảo form chặn dữ liệu rỗng/sai định dạng; cần đồng bộ thông báo lỗi rõ ràng trên giao diện. |
+| *S3* | Kiểm tra luồng Quét hóa đơn AI & bộ lọc lịch sử giao dịch (Task 2 & 3) | Trải nghiệm và kiểm tra luồng Quét hóa đơn AI tạo bản nháp (`05-quet-hoa-don-ai`) cùng bộ lọc lịch sử giao dịch. | Xác nhận luồng trích xuất bản nháp và lọc dữ liệu hoạt động ổn định; cần tối ưu hiển thị bảng/thẻ trên màn hình nhỏ. |
+| *S4* | Bảng kiểm thử thủ công & bằng chứng responsive đa thiết bị (Task 2 & 4) | Lập bảng kiểm thử thủ công chi tiết (`doc/TEST_REPORT.md`) cho 4 nhóm tính năng tương tác và chụp ảnh kiểm thử giao diện trên 3 kích thước Mobile (`375px`), Tablet (`768px`), Desktop (`1280px`) tại `doc/responsive/`. | Hoàn thành 100% test cases đạt yêu cầu và đầy đủ minh chứng responsive; đã kiểm tra kỹ lỗi tràn khung trên mobile. |
+| *S5* | Rà soát minh chứng, tự đánh giá 5 Sprint & quy trình PR (Task 1 & 5) | Rà soát toàn bộ minh chứng kiểm thử, cập nhật báo cáo tự đánh giá 5 Sprint (`doc/TU-DANH-GIA-5-SPRINT.md`, `doc/BANG-TU-DANH-GIA-4-THANH-VIEN.md`, `doc/TU-DANH-GIA-PHAM-MINH-PHUC.md`) và tạo Pull Request (`docs/phuc-test-responsive`) vào nhánh `main`. | Hoàn tất đầy đủ tài liệu phần việc được giao trước hạn nộp; đã đối chiếu đúng cấu trúc thư mục và quy trình Git Flow của nhóm. |
