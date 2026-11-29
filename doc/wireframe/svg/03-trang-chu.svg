@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="814" viewBox="0 0 400 814">
+<rect width="100%" height="100%" fill="#FAFAFA"/>
+<text x="26" y="23.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#424242" xml:space="preserve">03 · Trang chủ (Dashboard)</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#424242"/></marker></defs>
+<g transform="translate(20,54)">
+<rect x="0" y="0" width="360" height="740" rx="18" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<text x="22" y="25.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">AI Smart Expense</text>
+<text x="340" y="23.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="8" font-weight="400" text-anchor="end" fill="#757575" xml:space="preserve">Trang chủ · Lịch sử · Giới thiệu · Liên hệ</text>
+<line x1="0" y1="38" x2="360" y2="38" stroke="#9E9E9E" stroke-width="1"/>
+<text x="22" y="70.7" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">Trang chủ</text>
+<line x1="0" y1="676" x2="360" y2="676" stroke="#9E9E9E" stroke-width="1"/>
+<ellipse cx="51.0" cy="693.0" rx="9.0" ry="9.0" fill="#F2F2F2" stroke="#616161"/>
+<text x="52.0" y="717.1" font-family="Inter, DejaVu Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">Trang chủ ●</text>
+<ellipse cx="231.0" cy="693.0" rx="9.0" ry="9.0" fill="#F2F2F2" stroke="#616161"/>
+<text x="232.0" y="717.1" font-family="Inter, DejaVu Sans, sans-serif" font-size="9" font-weight="400" text-anchor="middle" fill="#212121" xml:space="preserve">Quét hóa đơn</text>
+<ellipse cx="311.0" cy="693.0" rx="9.0" ry="9.0" fill="#F2F2F2" stroke="#616161"/>
+<text x="312.0" y="717.1" font-family="Inter, DejaVu Sans, sans-serif" font-size="9" font-weight="400" text-anchor="middle" fill="#212121" xml:space="preserve">Cá nhân</text>
+<rect x="152" y="678" width="44" height="40" rx="12" fill="#616161" stroke="#424242" stroke-width="1.2"/>
+<text x="174.0" y="705.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">+</text>
+<rect x="16" y="88" width="328" height="96" rx="14" fill="#BDBDBD" stroke="#616161" stroke-width="1.2"/>
+<text x="36" y="108.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#212121" xml:space="preserve">Số dư khả dụng</text>
+<text x="36" y="142.1" font-family="Inter, DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">0 đ</text>
+<text x="36" y="166.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#212121" xml:space="preserve">Chưa thiết lập số dư ban đầu</text>
+<rect x="16" y="196" width="328" height="104" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<rect x="30" y="208" width="300" height="38" rx="8" fill="#FFF8C4" stroke="#D6B656" stroke-width="1.2"/>
+<text x="180.0" y="230.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#212121" xml:space="preserve">⚠ Vui lòng thiết lập số dư ban đầu trước khi thêm khoản chi.</text>
+<rect x="30" y="254" width="300" height="36" rx="8" fill="#616161" stroke="#424242" stroke-width="1.2"/>
+<text x="180.0" y="276.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">Thiết lập số dư ban đầu</text>
+<rect x="16" y="312" width="328" height="58" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<rect x="26" y="322" width="150" height="38" rx="8" fill="#616161" stroke="#424242" stroke-width="1.2"/>
+<text x="101.0" y="345.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">Thêm khoản chi</text>
+<rect x="184" y="322" width="150" height="38" rx="8" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<text x="259.0" y="345.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#212121" xml:space="preserve">Quét hóa đơn</text>
+<rect x="16" y="382" width="328" height="58" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="36" y="400.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#757575" xml:space="preserve">Chi tiêu tháng 11/2026</text>
+<text x="36" y="427.3" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">0 đ</text>
+<rect x="16" y="452" width="328" height="150" rx="12" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="36" y="474.6" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">Khoản chi gần đây</text>
+<text x="328" y="473.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="end" fill="#212121" xml:space="preserve">[Xem tất cả]</text>
+<ellipse cx="42.0" cy="506.0" rx="12.0" ry="12.0" fill="#F2F2F2" stroke="#616161"/>
+<text x="68" y="501.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#212121" xml:space="preserve">Danh mục · ghi chú</text>
+<text x="68" y="514.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="8" font-weight="400" text-anchor="start" fill="#757575" xml:space="preserve">dd/mm/yyyy</text>
+<text x="328" y="506.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="700" text-anchor="end" fill="#212121" xml:space="preserve">− 45.000 đ</text>
+<ellipse cx="42.0" cy="542.0" rx="12.0" ry="12.0" fill="#F2F2F2" stroke="#616161"/>
+<text x="68" y="537.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#212121" xml:space="preserve">Danh mục · ghi chú</text>
+<text x="68" y="550.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="8" font-weight="400" text-anchor="start" fill="#757575" xml:space="preserve">dd/mm/yyyy</text>
+<text x="328" y="542.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="700" text-anchor="end" fill="#212121" xml:space="preserve">− 45.000 đ</text>
+<ellipse cx="42.0" cy="578.0" rx="12.0" ry="12.0" fill="#F2F2F2" stroke="#616161"/>
+<text x="68" y="573.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#212121" xml:space="preserve">Danh mục · ghi chú</text>
+<text x="68" y="586.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="8" font-weight="400" text-anchor="start" fill="#757575" xml:space="preserve">dd/mm/yyyy</text>
+<text x="328" y="578.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="700" text-anchor="end" fill="#212121" xml:space="preserve">− 45.000 đ</text>
+</g></svg>
