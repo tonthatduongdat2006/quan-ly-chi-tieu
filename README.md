@@ -219,14 +219,10 @@ erDiagram
 
 # XỬ LÝ FEEDBACK TỪ CÁC NHÓM KHÁC
 
-| # | Nguồn góp ý (Nhóm / Link Issue) | Nội dung góp ý nhận được | Quyết định | Minh chứng xử lý (Commit / PR) hoặc Lý do không làm | Nguồn |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Nhóm 2 (Peer Review UI/UX) | Hiển thị rõ **Điều khoản sử dụng** và **Chính sách quyền riêng tư** (có thể mở xem chi tiết và bắt buộc đồng ý trước khi tạo tài khoản) | Đồng ý sửa | Đã cập nhật form đăng ký trên `public/index.html` (`https://quan-ly-chi-tieu-sooty.vercel.app/`) thêm checkbox đồng ý và liên kết mở nội dung Điều khoản sử dụng & Chính sách quyền riêng tư; xem ảnh minh chứng ngay bên dưới bảng này | ![TN điều khoản](doc/tin-nhan-dieu-khoan.png) |
-| 2 | Nhóm 5 (Peer Review UI/UX) | Tự động đăng nhập và chuyển thẳng vào ứng dụng sau khi đăng ký thành công thay vì bắt đăng nhập lại | Đồng ý sửa | Đã cập nhật luồng xử lý đăng ký trên giao diện để tự lưu phiên và điều hướng thẳng vào trang chủ sau khi tạo tài khoản thành công | ![TN đăng nhập](doc/tin-nhan-dang-nhap.png) |
-
-| Đăng ký | Điều khoản |
-| :---: | :---: |
-| ![Đăng ký](doc/02-dang-ky-tai-khoan.png) | ![Đăng ký và điều khoản](doc/Dieu-khoan.png) |
+| # | Nguồn góp ý (Nhóm / Link Issue) | Nội dung góp ý nhận được | Quyết định | Minh chứng xử lý (Commit / PR) hoặc Lý do không làm | Nguồn | Đã thay đổi theo góp ý |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Nhóm 2 (Peer Review UI/UX) | Hiển thị rõ **Điều khoản sử dụng** và **Chính sách quyền riêng tư** (có thể mở xem chi tiết và bắt buộc đồng ý trước khi tạo tài khoản) | Đồng ý sửa | Đã cập nhật form đăng ký trên `public/index.html` (`https://quan-ly-chi-tieu-sooty.vercel.app/`) thêm checkbox đồng ý và liên kết mở nội dung Điều khoản sử dụng & Chính sách quyền riêng tư; xem ảnh minh chứng ngay bên dưới bảng này | ![TN điều khoản](doc/tin-nhan-dieu-khoan.png) | ![Đăng ký](doc/02-dang-ky-tai-khoan.png) |
+| 2 | Nhóm 5 (Peer Review UI/UX) | Tự động đăng nhập và chuyển thẳng vào ứng dụng sau khi đăng ký thành công thay vì bắt đăng nhập lại | Đồng ý sửa | Đã cập nhật luồng xử lý đăng ký trên giao diện để tự lưu phiên và điều hướng thẳng vào trang chủ sau khi tạo tài khoản thành công | ![TN đăng nhập](doc/tin-nhan-dang-nhap.png) | ![Đăng ký và điều khoản](doc/Dieu-khoan.png) |
 
 ## Demo & Ảnh chụp màn hình (Screenshots)
 
