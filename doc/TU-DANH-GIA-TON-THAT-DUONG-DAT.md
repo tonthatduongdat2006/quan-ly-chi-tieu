@@ -11,9 +11,9 @@
 | Thành viên | Tỷ lệ đóng góp | Ghi chú |
 | :--- | :---: | :--- |
 | **Tôn Thất Dương Đạt** | **30%** | Điều phối kỹ thuật, mã nguồn, luồng nghiệp vụ, AI nhập nhanh, CSDL/API, triển khai, log & tài liệu |
-| **Văn Lê Tiến Hùng** | **30%** | Định hướng giao diện/luồng thao tác, kiểm thử luồng dữ liệu, theo dõi GA4 & UI/UX Peer Review |
+| **Văn Lê Tiến Hùng** | **25%** | Định hướng giao diện/luồng thao tác, kiểm thử luồng dữ liệu, theo dõi GA4 & UI/UX Peer Review |
 | **Nguyễn Hải Đăng** | **20%** | Đối chiếu thêm minh chứng/báo cáo thực tế theo từng Sprint |
-| **Phạm Minh Phúc** | **20%** | Đối chiếu thêm minh chứng/báo cáo thực tế theo từng Sprint |
+| **Phạm Minh Phúc** | **25%** | Đối chiếu thêm minh chứng/báo cáo thực tế theo từng Sprint |
 | **Tổng cộng** | **100%** | — |
 
 ---
