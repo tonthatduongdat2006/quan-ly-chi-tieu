@@ -8,6 +8,7 @@
  *  - POST /api/ai/parse-receipt   đọc ảnh hóa đơn   -> giao dịch
  *  Không có chế độ giả lập: AI lỗi thì trả lỗi, không bao giờ bịa kết quả.
  */
+const Sentry = require('@sentry/node');
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -20,7 +21,14 @@ try {
     process.env[m[1]] = /^(["']).*\1$/.test(m[2]) ? m[2].slice(1, -1) : m[2].replace(/\s+#.*$/, '');
   }
 } catch { /* không có .env: dùng biến môi trường của hosting */ }
-
+// ---------- Sentry: theo dõi lỗi backend ----------
+if (process.env.SENTRY_DSN) {
+  Sentry.init({
+    dsn: process.env.SENTRY_DSN,
+    environment: process.env.NODE_ENV || 'development',
+    debug: true,
+  });
+}
 /* ---------- Cấu hình ---------- */
 const env = process.env;
 const num = (k, d) => { const n = parseInt(env[k], 10); return Number.isFinite(n) && n >= 0 ? n : d; };
@@ -332,8 +340,18 @@ const server = http.createServer(async (req, res) => {
     if (CFG.serveFrontend && (req.method === 'GET' || req.method === 'HEAD')) return serveStatic(req, res, p);
     throw new ApiError(404, 'not_found', 'Không tìm thấy.');
   } catch (e) {
-    const err = e instanceof ApiError ? e : (console.error('[error]', e), new ApiError(500, 'server_error', 'Lỗi máy chủ.'));
-    res.errCode = err.code;
+  if (e instanceof ApiError) {
+    // Lỗi nghiệp vụ/API đã dự kiến
+  } else {
+    console.error('[error]', e);
+    Sentry.captureException(e);
+  }
+
+  const err = e instanceof ApiError
+    ? e
+    : new ApiError(500, 'server_error', 'Lỗi máy chủ.');
+
+  res.errCode = err.code;
     if (res.headersSent) return res.end();
     send(res, err.status, { error: { code: err.code, message: err.message } }, { ...err.headers, ...(err.status === 413 ? { Connection: 'close' } : {}) });
   }
