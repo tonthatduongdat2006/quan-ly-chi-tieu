@@ -23,7 +23,7 @@ Các trang con có thanh điều hướng chung (Trang chủ · Lịch sử · G
 
 - **Giao diện:** HTML, React 18 (bản UMD, không cần build) + `htm` trong `public/index.html`; JavaScript thuần trong `history.html`.
 - **Tailwind CSS v4** cài qua npm (`tailwindcss`, `@tailwindcss/cli`), biên dịch sẵn thành file CSS tĩnh — không dùng CDN.
-- **Backend:** Node.js thuần (`server.js`, không thư viện ngoài) — phục vụ `public/` và API AI.
+- **Backend:** Node.js (`server.js`) — phục vụ `public/` và API AI; sử dụng `@sentry/node` để theo dõi và ghi nhận lỗi runtime.
 - **Theo dõi:** Google Analytics 4.
 
 ```text
@@ -92,6 +92,7 @@ Xem chi tiết và giá trị mặc định trong [`.env.example`](.env.example)
 
 - `AI_PROVIDER`: `anthropic` (mặc định) hoặc `openai` (OpenAI hoặc dịch vụ tương thích, đặt thêm `AI_BASE_URL`).
 - `AI_API_KEY`: khóa API, **chỉ đặt ở backend**.
+- `SENTRY_DSN`: DSN của dự án Sentry, dùng để gửi lỗi backend lên hệ thống theo dõi tập trung. Không bắt buộc khi chạy local.
 - `AI_MODEL_TEXT` / `AI_MODEL_VISION`: model cho tin nhắn / cho ảnh hóa đơn. Mặc định dùng model nhỏ, rẻ cho tin nhắn và model mạnh hơn cho ảnh. Hãy kiểm tra tên model còn hiệu lực trong tài khoản của bạn.
 - `ALLOWED_ORIGINS`, `RATE_LIMIT_PER_MIN`, `DAILY_REQUEST_LIMIT`, `TRUST_PROXY_HOPS`: bảo vệ chi phí, xem phần Bảo mật.
 
@@ -103,7 +104,7 @@ Backend phục vụ luôn giao diện trong `public/`, cùng domain nên không 
 
 1. Đẩy thư mục này lên Git (đã có `.gitignore` chặn `.env`).
 2. Tạo Web Service trên hosting chạy Node (Render, Railway, Fly.io, VPS…). Lệnh khởi động: `node server.js`. Hoặc dùng `Dockerfile` đi kèm.
-3. Trong phần **Environment Variables** của hosting, đặt `AI_API_KEY`, và `TRUST_PROXY_HOPS=1` (hosting thường có 1 lớp proxy).
+3. Trong phần **Environment Variables** của hosting, đặt `AI_API_KEY`, `SENTRY_DSN` và `TRUST_PROXY_HOPS=1` (hosting thường có 1 lớp proxy).
 4. Hosting cấp domain HTTPS, mở domain đó là dùng được.
 
 ### Cách B — frontend và backend ở hai nơi
@@ -210,7 +211,7 @@ erDiagram
 ## Theo dõi, Ghi log
 
 - **Google Analytics 4 (`G-L4X1JXCPK0`):** Đã gắn thẻ `gtag.js` và mở quyền `Content-Security-Policy` trong `server.js` để theo dõi lượt xem trang và người dùng hoạt động theo thời gian thực trên [AI Smart Expense](https://quan-ly-chi-tieu-sooty.vercel.app/).
-- **Ghi nhận lỗi & Log hệ thống:** Backend `server.js` ghi log từng request (`method`, `path`, `status`, `latency`, mã lỗi) ra stdout và theo dõi lỗi runtime trên Vercel.
+- **Ghi nhận lỗi & Log hệ thống:** Backend `server.js` ghi log từng request (`method`, `path`, `status`, `latency`, mã lỗi) ra stdout. Sử dụng `@sentry/node` để tự động khởi tạo Sentry khi có `SENTRY_DSN` và gửi các lỗi runtime lên dự án Sentry `group6-quanlychitieu-api`.
 
 | Minh chứng GA4 Realtime |
 | :---: |
