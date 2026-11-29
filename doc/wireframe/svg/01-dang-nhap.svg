@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="814" viewBox="0 0 400 814">
+<rect width="100%" height="100%" fill="#FAFAFA"/>
+<text x="26" y="23.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#424242" xml:space="preserve">01 · Đăng nhập</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#424242"/></marker></defs>
+<g transform="translate(20,54)">
+<rect x="0" y="0" width="360" height="740" rx="18" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<text x="22" y="25.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">AI Smart Expense</text>
+<text x="340" y="23.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="8" font-weight="400" text-anchor="end" fill="#757575" xml:space="preserve">Trang chủ · Lịch sử · Giới thiệu · Liên hệ</text>
+<line x1="0" y1="38" x2="360" y2="38" stroke="#9E9E9E" stroke-width="1"/>
+<rect x="150" y="80" width="60" height="60" rx="8" fill="#F2F2F2" stroke="#9E9E9E" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="150" y1="80" x2="210" y2="140" stroke="#9E9E9E" stroke-dasharray="4,4"/><line x1="210" y1="80" x2="150" y2="140" stroke="#9E9E9E" stroke-dasharray="4,4"/>
+<text x="180.0" y="114.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#757575" xml:space="preserve">Logo</text>
+<text x="180.0" y="169.3" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">AI Smart Expense</text>
+<text x="180.0" y="188.8" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#757575" xml:space="preserve">Đăng nhập để tiếp tục</text>
+<text x="36" y="225.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">Email</text>
+<rect x="30" y="232" width="300" height="34" rx="8" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="36" y="253.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#757575" xml:space="preserve">ban@email.com</text>
+<text x="36" y="287.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">Mật khẩu</text>
+<rect x="30" y="294" width="300" height="34" rx="8" fill="#FFFFFF" stroke="#9E9E9E" stroke-width="1.2"/>
+<text x="36" y="315.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#757575" xml:space="preserve">Nhập mật khẩu                                  [hiện]</text>
+<rect x="30" y="344" width="300" height="40" rx="8" fill="#616161" stroke="#424242" stroke-width="1.2"/>
+<text x="180.0" y="368.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">Đăng nhập</text>
+<text x="180.0" y="405.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#757575" xml:space="preserve">Giới thiệu   ·   Liên hệ</text>
+<text x="180.0" y="425.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#212121" xml:space="preserve">Chưa có tài khoản?  [Đăng ký]</text>
+<rect x="30" y="470" width="300" height="110" rx="4" fill="#FFF8C4" stroke="#D6B656" stroke-width="1.2"/>
+<text x="40" y="502.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">Ghi chú:</text><text x="40" y="515.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• Sai email/mật khẩu → báo lỗi ngay dưới form</text><text x="40" y="528.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• Nút [hiện] hiện/ẩn mật khẩu</text><text x="40" y="541.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• Enter chuyển sang ô kế tiếp</text><text x="40" y="554.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• Đăng nhập xong → Trang chủ (03)</text>
+</g></svg>

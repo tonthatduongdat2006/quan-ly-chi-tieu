@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="634" viewBox="0 0 1064 634">
+<rect width="100%" height="100%" fill="#FAFAFA"/>
+<text x="26" y="23.9" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#424242" xml:space="preserve">00 · Sơ đồ luồng màn hình</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#424242"/></marker></defs>
+<g transform="translate(20,54)">
+<rect x="0" y="0" width="1024" height="560" rx="8" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<text x="26" y="33.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#212121" xml:space="preserve">Sơ đồ luồng màn hình (Screen flow)</text>
+<rect x="40" y="220" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="125.0" y="249.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">01 Đăng nhập</text>
+<rect x="40" y="340" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="125.0" y="369.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">02 Đăng ký</text>
+<rect x="300" y="220" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="385.0" y="249.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">03 Trang chủ</text>
+<rect x="300" y="70" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="385.0" y="99.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">04 Thiết lập số dư</text>
+<rect x="580" y="90" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="665.0" y="119.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">05 Thêm khoản chi/thu</text>
+<rect x="580" y="220" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="665.0" y="249.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">06 Quét hóa đơn AI</text>
+<rect x="580" y="350" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="665.0" y="379.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">07 Cá nhân</text>
+<rect x="830" y="350" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="915.0" y="379.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">08 Lịch sử</text>
+<rect x="830" y="460" width="170" height="50" rx="10" fill="#F2F2F2" stroke="#616161" stroke-width="1.2"/>
+<text x="915.0" y="489.2" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#212121" xml:space="preserve">09 Giới thiệu / Liên hệ</text>
+<line x1="210.0" y1="245.0" x2="300.0" y2="245.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="226.8" y="222.0" width="56.4" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="255.0" y="233.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">đăng nhập</text>
+<line x1="179.2" y1="340.0" x2="330.8" y2="270.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="190.4" y="296.0" width="129.2" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="255.0" y="307.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">đăng ký → tự đăng nhập</text>
+<line x1="125.0" y1="270.0" x2="125.0" y2="340.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="385.0" y1="220.0" x2="385.0" y2="120.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="345.6" y="161.0" width="78.8" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="385.0" y="172.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">chưa có số dư</text>
+<line x1="438.8" y1="220.0" x2="611.2" y2="140.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="471.6" y="171.0" width="106.8" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="525.0" y="182.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">+ / Thêm khoản chi</text>
+<line x1="470.0" y1="245.0" x2="580.0" y2="245.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="488.4" y="222.0" width="73.2" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="525.0" y="233.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">Quét hóa đơn</text>
+<line x1="438.8" y1="270.0" x2="611.2" y2="350.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="491.2" y="301.0" width="67.6" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="525.0" y="312.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">tab Cá nhân</text>
+<line x1="750.0" y1="375.0" x2="830.0" y2="375.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="742.2" y="352.0" width="95.6" height="16" fill="#FFFFFF" opacity="0.9"/>
+<text x="790.0" y="363.5" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#616161" xml:space="preserve">Lịch sử chi tiết</text>
+<line x1="721.8" y1="400.0" x2="858.2" y2="460.0" stroke="#424242" stroke-width="1.4" marker-end="url(#ar)"/>
+<rect x="40" y="430" width="480" height="110" rx="4" fill="#FFF8C4" stroke="#D6B656" stroke-width="1.2"/>
+<text x="50" y="443.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">Ghi chú:</text><text x="50" y="456.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• Mọi trang có thanh điều hướng</text><text x="50" y="469.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">  Trang chủ · Lịch sử · Giới thiệu · Liên hệ</text><text x="50" y="482.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• Bottom tab (mobile): Trang chủ,</text><text x="50" y="495.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">  +, Quét hóa đơn, Cá nhân</text><text x="50" y="508.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• AI chỉ tạo bản nháp; dữ liệu chỉ</text><text x="50" y="521.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">  được lưu khi người dùng xác nhận</text><text x="50" y="534.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#5D4E00" xml:space="preserve">• 05 Lưu / 06 Xác nhận lưu → quay về 03</text>
+</g></svg>
