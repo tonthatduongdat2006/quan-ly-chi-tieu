@@ -222,7 +222,7 @@ erDiagram
 | # | Nguồn góp ý (Nhóm / Link Issue) | Nội dung góp ý nhận được | Quyết định | Minh chứng xử lý (Commit / PR) hoặc Lý do không làm | Nguồn | Đã thay đổi theo góp ý |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Nhóm 2 (Peer Review — Giao diện & nội dung form đăng ký) | Hiển thị rõ **Điều khoản sử dụng** và **Chính sách quyền riêng tư** (có thể mở xem chi tiết và bắt buộc đồng ý trước khi tạo tài khoản) | Đồng ý sửa | Đã cập nhật form đăng ký trên `public/index.html` (`https://quan-ly-chi-tieu-sooty.vercel.app/`) thêm checkbox đồng ý và liên kết mở nội dung Điều khoản sử dụng & Chính sách quyền riêng tư | ![TN điều khoản](doc/tin-nhan-dieu-khoan.png) | ![Điều khoản](doc/Dieu-khoan.png) |
-| 2 | Nhóm 1 (Peer Review — Trải nghiệm & luồng thao tác) | Nhập xong một ô thì tự động chuyển sang ô nhập tiếp theo | Đồng ý sửa, đã hoàn thành | Chức năng nhấn **Enter** để chuyển sang ô nhập tiếp theo trên `public/index.html` (PR #8). Sau góp ý (tin nhắn 18:58 29/11/2026), bổ sung dòng gợi ý *"Mẹo: nhấn Enter (trên điện thoại: phím Tiếp) để chuyển sang ô nhập tiếp theo"* dưới các form nhập liệu | ![TN Enter](doc/tin-nhan-enter.png) | ![Enter](doc/enter.png) |
+| 2 | Nhóm 1 (Peer Review — Trải nghiệm & luồng thao tác) | Nhập xong một ô thì tự động chuyển sang ô nhập tiếp theo | Đồng ý sửa | Chức năng nhấn **Enter** để chuyển sang ô nhập tiếp theo trên `public/index.html` (PR #8). Sau góp ý (tin nhắn 18:58 29/11/2026), bổ sung dòng gợi ý *"Mẹo: nhấn Enter (trên điện thoại: phím Tiếp) để chuyển sang ô nhập tiếp theo"* dưới các form nhập liệu | ![TN Enter](doc/tin-nhan-enter.png) | ![Enter](doc/enter.png) |
 
 ## Demo & Ảnh chụp màn hình (Screenshots)
 
