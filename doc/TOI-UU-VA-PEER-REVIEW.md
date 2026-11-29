@@ -63,4 +63,4 @@ Tài liệu này tổng hợp kết quả kiểm tra tối ưu (**Task 4**) và 
 | :--- | :--- | :--- |
 | Tinh gọn màn hình chính, tách thành nhiều trang | Văn Lê Tiến Hùng | Đã tách 4 trang có URL riêng, dùng Tailwind CSS cho các trang con (PR #8). |
 | Cho người dùng kiểm tra, sửa dữ liệu AI trước khi lưu | Văn Lê Tiến Hùng | Quét hóa đơn tạo **bản nháp**, người dùng sửa rồi mới bấm lưu. |
-| Bổ sung minh chứng kiểm thử và responsive | Phạm Minh Phúc | `doc/TEST_REPORT.md` và ảnh `doc/responsive/` (PR #4). |
+| Bổ sung minh chứng kiểm thử và responsive | Phạm Minh Phúc | `doc/TEST_REPORT.md` và ảnh `doc/responsive/` (PR #4). | 
