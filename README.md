@@ -50,7 +50,7 @@ git clone https://github.com/tonthatduongdat2006/quan-ly-chi-tieu.git
 cd quan-ly-chi-tieu
 npm install          # cài Tailwind CSS (devDependencies)
 npm run build:css    # biên dịch src/styles/*.css -> public/css/*.css (cần chạy lại khi thêm class Tailwind mới)
-cp .env.example .env # điền AI_API_KEY (và AI_PROVIDER nếu không dùng anthropic)
+copy .env.example .env # điền AI_API_KEY (và AI_PROVIDER nếu không dùng anthropic)
 npm start            # mở http://localhost:3000
 npm test             # chạy kiểm thử backend
 ```
