@@ -137,7 +137,7 @@ Log của backend (stdout) ghi mỗi request một dòng cùng mã lỗi; chi ti
 
 ## Thiết kế cơ sở dữ liệu (ERD) — chưa kết nối ứng dụng
 
-> Đây là **bản thiết kế**. Ứng dụng hiện **chưa** đọc/ghi PostgreSQL (dữ liệu đang ở `localStorage`). File `db/schema.sql` hiện có cấu trúc khác với ERD dưới đây và cần được đồng bộ.
+> Đây là **bản thiết kế**. Ứng dụng hiện **chưa** đọc/ghi PostgreSQL (dữ liệu đang ở `localStorage`). File db/schema.sql khớp với ERD dưới đây (5 bảng, cùng tên cột và khóa ngoại), có thêm ràng buộc kiểm tra dữ liệu và Row Level Security; đã chạy thử trên PostgreSQL 16.
 
 Thiết kế trên PostgreSQL (Supabase) gồm 5 bảng (`profiles`, `categories`, `transactions`, `budgets`, `savings_jars`) có khóa ngoại liên kết:
 
