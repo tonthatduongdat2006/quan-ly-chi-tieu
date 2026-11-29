@@ -243,13 +243,13 @@ erDiagram
 | :---: | :---: |
 | ![Thiết lập số dư](doc/03-thiet-lap-so-du.png) | ![Thêm khoản chi](doc/04-them-khoan-chi.png) |
 
-| 5. Quét hóa đơn AI (1) | 6. Quét hóa đơn AI (2) |
+| 5. Khoản thu nhập | 6. Quét hóa đơn AI |
 | :---: | :---: |
-| ![Quét hóa đơn AI 1](doc/05-quet-hoa-don-ai1.png) | ![Quét hóa đơn AI 2](doc/05-quet-hoa-don-ai2.png) |
+| ![Khoản thu](doc/05-them-khoan-thu.png) | ![Quét hóa đơn AI](doc/06-quet-hoa-don-ai.png) |
 
-| 7. Quét hóa đơn AI (3) | 8. Cá nhân & Tài khoản |
-| :---: | :---: |
-| ![Quét hóa đơn AI 3](doc/05-quet-hoa-don-ai3.png) | ![Cá nhân](doc/06-Ca-nhan.png) |
+| 7. Cá nhân & Tài khoản | 
+| :---: | 
+| ![Cá nhân](doc/07-Ca-nhan.png) |
 ## Thành viên & Đánh giá (Nhóm 6)
 
 | Thành viên | Mã sinh viên | Phụ trách / Vai trò | Đánh giá chung (1 file chung) | Tự đánh giá bản thân |
