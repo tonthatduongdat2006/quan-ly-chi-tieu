@@ -6,17 +6,15 @@
 * **Dự án:** Quản Lý Chi Tiêu Cá Nhân — [AI Smart Expense](https://quan-ly-chi-tieu-sooty.vercel.app/)
 * **Vai trò thực tế:** Điều phối kỹ thuật, xây dựng/chỉnh sửa mã nguồn, luồng nghiệp vụ, AI nhập nhanh (tin nhắn & hóa đơn), cơ sở dữ liệu/API, cấu hình biến môi trường, triển khai, xử lý lỗi/log và tài liệu dự án (phối hợp triển khai kỹ thuật cùng **Claude**, trao đổi và tiếp thu góp ý giao diện/trải nghiệm người dùng từ **Văn Lê Tiến Hùng**).
 
-### Tỷ lệ đóng góp nhóm
+## Tỷ lệ đóng góp nhóm
 
 | Thành viên | Tỷ lệ đóng góp | Ghi chú |
 | :--- | :---: | :--- |
 | **Tôn Thất Dương Đạt** | **30%** | Điều phối kỹ thuật, mã nguồn, luồng nghiệp vụ, AI nhập nhanh, CSDL/API, triển khai, log & tài liệu |
 | **Văn Lê Tiến Hùng** | **25%** | Định hướng giao diện/luồng thao tác, kiểm thử luồng dữ liệu, theo dõi GA4 & UI/UX Peer Review |
+| **Phạm Minh Phúc** | **25%** | Kiểm thử thủ công (Manual QA), kiểm thử responsive (375px / 768px / 1280px) & báo cáo tiến độ 5 Sprint |
 | **Nguyễn Hải Đăng** | **20%** | Đối chiếu thêm minh chứng/báo cáo thực tế theo từng Sprint |
-| **Phạm Minh Phúc** | **25%** | Đối chiếu thêm minh chứng/báo cáo thực tế theo từng Sprint |
 | **Tổng cộng** | **100%** | — |
-
----
 
 ## 1. Tổng quan công việc & mức độ đóng góp
 
