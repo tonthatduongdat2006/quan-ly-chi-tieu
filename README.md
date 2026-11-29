@@ -231,7 +231,7 @@ erDiagram
 ## Demo & Ảnh chụp màn hình (Screenshots)
 
 - **Link triển khai (Live Web):** https://quan-ly-chi-tieu-sooty.vercel.app/
-- **Video Demo (YouTube, 720p, ≤ 10 phút):** [Xem video demo trên YouTube](https://youtu.be/Lj0kUyLQhjQ)
+- **Video Demo (YouTube, 720p, ≤ 10 phút):** [Xem video demo trên YouTube](https://youtu.be/_nfoiKUVhzI)
 
 ### Ảnh chụp màn hình giao diện
 
